@@ -3,6 +3,8 @@
 **Computer Engineering student at Toronto Metropolitan University**  
 Greater Toronto Area, Ontario, Canada
 
+**[Visit my personal portfolio](https://syed-ahmed0.github.io/)**
+
 I enjoy building practical software that connects engineering with real-world problems. My experience spans full-stack web development, embedded systems, university student services, and hospital information systems.
 
 I'm exploring **2027 internship and co-op opportunities** in software engineering, AI, cloud computing, embedded systems, and enterprise technology.
