@@ -9,24 +9,13 @@ I'm exploring **2027 internship and co-op opportunities** in software engineerin
 
 ## Selected projects
 
-### FYEO Statistics Platform
-A collaborative full-stack application for tracking student advising and service activity.
+| Project | What to explore | Technologies |
+| --- | --- | --- |
+| [Inquiry Desk — FYEO Statistics](https://github.com/syed-ahmed0/fyeo-stats-demo) | **[Live interactive demo](https://syed-ahmed0.github.io/fyeo-stats-demo/)** — log anonymous inquiries, inspect analytics and export a spreadsheet. | JavaScript, Python, FastAPI, SQLite, Google Sheets |
+| [AskFYEO — RAG assistant](https://github.com/syed-ahmed0/ask-fyeo-rag) | **[Live interactive demo](https://syed-ahmed0.github.io/ask-fyeo-rag/)** — ask fictional student-services questions and inspect retrieved FAQ evidence. | Python, FastAPI, JavaScript, BM25, optional local LLM |
+| [Embedded Media Center](https://github.com/syed-ahmed0/embedded-media-center) | **[Hardware demonstration photos](https://github.com/syed-ahmed0/embedded-media-center#hardware-demonstration)** — view the original physical board, LCD, audio interface, games and maze renderer. | C, ARM Cortex-M3, CMSIS-RTOS, GPIO, USB audio |
 
-- React dashboard for recording and reviewing service interactions.
-- Express REST API, MongoDB data models, and Google Sheets integration.
-- Staff administration and authenticated application workflows.
-
-**Technologies:** JavaScript, React, Vite, Node.js, Express, MongoDB, Google Sheets API  
-*Source code is private.*
-
-### Embedded Multimedia System
-A hardware-based multimedia application developed for an embedded systems engineering course.
-
-- Graphical user interface, media gallery, and interactive applications.
-- Audio processing and USB audio functionality.
-- Real-time graphics rendering, including a raycasting engine.
-
-**Technologies:** C, embedded systems, real-time software, graphical interfaces
+The web demos use synthetic data and run directly in the browser. They are independent portfolio reconstructions of earlier FYEO projects, not official university services. The embedded project documents the original on-device demonstration.
 
 ## Technical interests
 
@@ -35,7 +24,8 @@ A hardware-based multimedia application developed for an embedded systems engine
 | Web development | JavaScript, React, HTML, CSS, Node.js, REST APIs |
 | Data and integration | MongoDB, application integration, Google Sheets API |
 | Embedded systems | C, real-time systems, graphics and audio processing |
-| Developer tools | Git, GitHub, Vite |
+| Applied AI | Retrieval-augmented generation, BM25, local LLM experimentation |
+| Developer tools | Git, GitHub, Vite, automated testing |
 
 ## What I'm working toward
 
